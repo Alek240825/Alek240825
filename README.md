@@ -1,16 +1,19 @@
-## Hi there 👋
+<h1 align="center">Alejandro Galicia · Backend & IA</h1>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&center=true&width=500&lines=Python+%7C+FastAPI+%7C+CrewAI;Fundador+de+NEUS-AL;Automatizaci%C3%B3n+con+IA" />
+</p>
 
-<!--
-**Alek240825/Alek240825** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🚀 Lo que construyo
+- **NEUS-AL**: soluciones de software e IA a la medida
+- **WACA**: asistente comercial de IA por WhatsApp
+- **NEUS-ACADEMY**: plataforma de aprendizaje adaptativo
 
-Here are some ideas to get you started:
+### 🛠️ Stack
+<img src="https://skillicons.dev/icons?i=python,fastapi,docker,postgres,mysql,redis,git,js" />
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 📊 Stats
+<img height="160" src="https://github-readme-stats.vercel.app/api?username=Alek240825&show_icons=true&theme=dark" />
+<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Alek240825&layout=compact&theme=dark" />
+
+### 📫 Contacto
+[Web NEUS-AL](https://tu-dominio) · [LinkedIn](https://linkedin.com/in/tu-usuario)
