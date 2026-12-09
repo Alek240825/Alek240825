@@ -60,8 +60,6 @@ pipeline de datos hasta agentes que generan estrategias listas para usar.
 | Proyecto | Qué hace | Tecnologías | Estado |
 |---|---|---|---|
 | **Hermes** | Agente de IA personal que trabaja dentro de mis repositorios: escribe código, documenta proyectos por fases, diseña en Penpot y ejecuta bancos de tareas, siempre con confirmación antes de cambiar algo. Memoria en 5 capas y modelos por niveles (gratis primero, pago de respaldo). | Python · FastAPI · Redis · ChromaDB · SQLite · MCP | 🔒 Privado · uso diario |
-| **Plataforma de aprendizaje con IA** | Plataforma de aprendizaje adaptativo: full-stack y ciberseguridad con un tutor de IA que ajusta el ritmo y genera ejercicios y exámenes. | FastAPI · React · Expo · PostgreSQL · Docker | 🔒 Privado · en desarrollo |
-| **WACA** | Asistente comercial en WhatsApp (Meta Cloud API oficial): responde con IA, califica leads y escala a una persona cuando hace falta. Panel de administración en React. | FastAPI · Redis · SQLite · React · Groq | 🔒 Privado · en desarrollo |
 | **[Portafolio](https://portafolio-personal-lovat.vercel.app)** | Mi portafolio personal, animado y accesible (reduced motion, foco, teclado). | Astro · React · Tailwind · Framer Motion | 🌐 En línea |
 
 ## 💼 Experiencia destacada
@@ -85,9 +83,6 @@ DSPy). Cerca de 10.000 registros por ciclo, sin intervención humana.
 ## 📊 Actividad
 
 <div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Alek240825&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true&count_private=true&locale=es" alt="Estadísticas de GitHub" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Alek240825&layout=compact&theme=github_dark&hide_border=true&locale=es" alt="Lenguajes más usados" />
 
 <img src="https://streak-stats.demolab.com?user=Alek240825&theme=github-dark-blue&hide_border=true&locale=es" alt="Racha de contribuciones" />
 
