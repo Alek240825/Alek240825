@@ -7,7 +7,6 @@
 <br/>
 
 [![Portafolio](https://img.shields.io/badge/Portafolio-ff7a45?style=for-the-badge&logo=vercel&logoColor=white)](https://portafolio-personal-lovat.vercel.app)
-[![NEUS-AL](https://img.shields.io/badge/NEUS--AL-2563eb?style=for-the-badge&logo=astro&logoColor=white)](https://neus-al.com)
 [![Correo](https://img.shields.io/badge/Correo-ea4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ing.alejandrogalicia@gmail.com)
 ![Bogotá, Colombia](https://img.shields.io/badge/Bogot%C3%A1-Colombia-30363d?style=for-the-badge&logo=googlemaps&logoColor=58a6ff)
 ![Freelance](https://img.shields.io/badge/Disponible-freelance-2ea043?style=for-the-badge)
@@ -25,7 +24,6 @@ pipeline de datos hasta agentes que generan estrategias listas para usar.
 - ⚙️ Integro LLMs vía API, despliego con **Docker** y trabajo con pruebas automatizadas (Pytest) y análisis estático (SonarQube).
 - 🧭 Antes de programar el sistema trabajé como asesor de cobranza: conozco el proceso desde adentro.
 - 🎓 Tecnólogo en Análisis y Desarrollo de Software — **SENA** (Mención de Honor, 2024–2025).
-- 🏢 Fundador de **[NEUS-AL](https://neus-al.com)**: sistemas web a la medida, IA y automatización para negocios.
 
 ## 🛠️ Stack
 
@@ -62,9 +60,8 @@ pipeline de datos hasta agentes que generan estrategias listas para usar.
 | Proyecto | Qué hace | Tecnologías | Estado |
 |---|---|---|---|
 | **Hermes** | Agente de IA personal que trabaja dentro de mis repositorios: escribe código, documenta proyectos por fases, diseña en Penpot y ejecuta bancos de tareas, siempre con confirmación antes de cambiar algo. Memoria en 5 capas y modelos por niveles (gratis primero, pago de respaldo). | Python · FastAPI · Redis · ChromaDB · SQLite · MCP | 🔒 Privado · uso diario |
-| **NEUS-ACADEMY** | Plataforma de aprendizaje adaptativo: full-stack y ciberseguridad con un tutor de IA que ajusta el ritmo y genera ejercicios y exámenes. | FastAPI · React · Expo · PostgreSQL · Docker | 🔒 Privado · en desarrollo |
+| **Plataforma de aprendizaje con IA** | Plataforma de aprendizaje adaptativo: full-stack y ciberseguridad con un tutor de IA que ajusta el ritmo y genera ejercicios y exámenes. | FastAPI · React · Expo · PostgreSQL · Docker | 🔒 Privado · en desarrollo |
 | **WACA** | Asistente comercial en WhatsApp (Meta Cloud API oficial): responde con IA, califica leads y escala a una persona cuando hace falta. Panel de administración en React. | FastAPI · Redis · SQLite · React · Groq | 🔒 Privado · en desarrollo |
-| **[neus-al.com](https://neus-al.com)** | Sitio corporativo de NEUS-AL, con formulario de contacto y documentos legales (Ley 1581). | Astro · TypeScript · Tailwind · Framer Motion · Resend | 🌐 En línea |
 | **[Portafolio](https://portafolio-personal-lovat.vercel.app)** | Mi portafolio personal, animado y accesible (reduced motion, foco, teclado). | Astro · React · Tailwind · Framer Motion | 🌐 En línea |
 
 ## 💼 Experiencia destacada
@@ -101,7 +98,7 @@ DSPy). Cerca de 10.000 registros por ciclo, sin intervención humana.
 <div align="center">
 
 **¿Tienes un proceso que se hace a mano y podría automatizarse?** Escríbeme:
-[ing.alejandrogalicia@gmail.com](mailto:ing.alejandrogalicia@gmail.com) · [neus-al.com](https://neus-al.com)
+[ing.alejandrogalicia@gmail.com](mailto:ing.alejandrogalicia@gmail.com) · [Portafolio](https://portafolio-personal-lovat.vercel.app)
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1f6feb,100:0d1117&height=100&section=footer" width="100%" alt="" />
 
